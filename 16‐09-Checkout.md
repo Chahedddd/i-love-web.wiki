@@ -1,0 +1,1 @@
+**Schrijf 3 dingen die je vandaag hebt geleerd. B.v.b. over nieuwe selector of structuur.**
