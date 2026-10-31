@@ -1,4 +1,4 @@
-### Wat kan ik al?
+## Wat kan ik al?
 
 **HTML**
 - Het verschil tussen `<button>` (blijft op dezelfde pagina) en `<a>` (gaat naar een andere pagina)
@@ -29,7 +29,7 @@
 - Waarom ik alles doe (zoals issues aanmaken)
 
 
-### Wat kan ik nog niet?
+## Wat kan ik nog niet?
 
 **HTML**
 - Het verschil tussen `<div>`, `<section>` en `<article>`
