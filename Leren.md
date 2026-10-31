@@ -50,5 +50,6 @@
 - Zelfstandig HTML schrijven zonder steeds voorbeelden nodig te hebben
 - GitHub zelfstandig kunnen gebruiken
 - Beter begrijpen waarom bepaalde code werkt
+- School en werk combineren
 
 
