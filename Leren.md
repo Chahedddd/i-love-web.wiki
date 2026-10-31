@@ -5,7 +5,7 @@
 - Semantische structuur: `header`, `nav`, `main`, `footer`, `article`
 - Losse HTML-pagina's aanmaken en aan elkaar koppelen
 - Iconen als inline SVG (kleur aanpasbaar met CSS) en een logo als `<img>`
-- <section> en <article> voor onderdelen van een pagina.
+- '<section>' en '<article>' voor onderdelen van een pagina.
 
 **CSS**
 - `display: none` om iets te verbergen
