@@ -3,11 +3,16 @@ Vragen toevoegen met antwoorden. Per vraag een demo'tje om het onderzoek te late
 
 **Waarom heeft elke `input` een `label`nodig?**
 - 
+-
 **Wat doe je met de attributen `type`, `autocomplete`, `inputmode` en `enterkeyhint`?**
 - 
+-
 **Wat doen fieldsets en legends in een formulier?**
 - 
+-
 **Wat doen `required`, `maxlength`, `min`, `max`, `step`?**
 -
+-
 **Welke input `psuedo-classes` ken je nog niet? Maak met allemaal een demo'tje.**
+-
 -
