@@ -15,4 +15,6 @@ Vragen toevoegen met antwoorden. Per vraag een demo'tje om het onderzoek te late
 -
 ### Welke input `psuedo-classes` ken je nog niet? Maak met allemaal een demo'tje. ###
 -
+
+http://127.0.0.1:5500/inputs.html
 -
