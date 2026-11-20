@@ -15,7 +15,13 @@ PORTFOLIOS:
 - Editorial design gebruikt. 
 - Verschillende kleuren uitgeprobeerd voor dezelfde pagina in Figma.
 - Veel tabs gebruikt in designs.
-- AI gebruikt, voornamelijk voor animaties die moeilijk zelf te maken zijn.
+- AI gebruikt, voornamelijk voor animaties.
 - Oefenen/testen met codepen.io of videos kijken.
+- Zet alleen beste werk in Portfolio, niet alles.
+
+AI:
+- Code pilot.
+- Probeert zo min mogelijk te gebruiken.
+- Dingen die ze leuk vindt, niet overlaten aan AI.
 
 https://cydstumpel.nl/
