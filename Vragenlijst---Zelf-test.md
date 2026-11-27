@@ -1,5 +1,7 @@
 1. Ik weet hoe ik met GitHub iteratief kan werken, gebruik issues en sub-issues, en ik kan uitleggen wat een fork, clone, commit, push, pull, merge en conflict inhouden. (3)
 
+https://github.com/Chahedddd/look-and-feel-corporate-identity
+
 ***
 
 2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. (2)
