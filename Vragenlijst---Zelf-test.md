@@ -53,11 +53,13 @@ https://github.com/Chahedddd/all-human-accessible-website/blob/main/README.md
 
 ***
 
-11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. (2)
+11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. (1)
 
 ***
 
-12. Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken. (0)
+12. Ik weet verschillende Gestalt wetten te benoemen en kan ze inzetten om ontwerpen beter (of slechter) te maken. (2)
+
+https://www.figma.com/design/N38oJoMkVccTdzwRz3x3PP/FDND-Interface-Inventory-Sprint-4--Copy-?node-id=9-5&p=f&t=2tPpiDFKAOLt2t3b-0
 
 ***
 
