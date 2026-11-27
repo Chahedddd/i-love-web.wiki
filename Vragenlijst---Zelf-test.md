@@ -49,6 +49,8 @@ https://github.com/Chahedddd/all-human-accessible-website/issues/9
 
 10. Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. (3)
 
+https://github.com/Chahedddd/all-human-accessible-website/blob/main/README.md
+
 ***
 
 11. Ik weet wat in CSS specificity, cascade en inheritance betekenen, en kan deze onderwerpen via een schets uitleggen aan iemand anders. (2)
@@ -61,9 +63,13 @@ https://github.com/Chahedddd/all-human-accessible-website/issues/9
 
 13. Ik weet hoe ik in HTML formulieren en formulierelementen maak, hoe ik validatieregels in HTML attributen meegeef, hoe ik verschillende states kan stylen met CSS en wat het verschil is tussen een placeholder en een label. (1)
 
+https://github.com/Davidoo379/look-and-feel-styleguide/issues/28
+
 ***
 
 14. Ik weet wat Custom Properties in CSS zijn, waarom ze zo heten, hoe je ze gebruikt en dynamisch inzet, en hoe ze samenwerken met specificity, cascade en inheritance. (2)
+
+https://github.com/Davidoo379/look-and-feel-styleguide/blob/main/styleguide.css
 
 ***
 
@@ -71,11 +77,13 @@ https://github.com/Chahedddd/all-human-accessible-website/issues/9
 
 ***
 
-16. Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet. (2)
+16. Ik weet wat keyframe animaties in CSS zijn, hoe je ze kunt gebruiken, hoe ze verschillen van transitions, en wanneer je wat inzet. (0)
 
 ***
 
 17. Ik weet het verschil tussen feedback en feedforward in een User Interface, hoe die samenwerken, en hoe duidelijke labels de User Interface beter kunnen maken. (1)
+
+
 
 ***
 
