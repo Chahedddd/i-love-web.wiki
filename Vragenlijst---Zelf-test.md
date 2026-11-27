@@ -5,11 +5,36 @@ https://github.com/Chahedddd/look-and-feel-corporate-identity
 ***
 
 2. Ik weet van HTML wat elementen, tags en attributen zijn, en hoe ik mijn HTML kan valideren, en van CSS wat selectors, properties, values, units en combinators zijn. (2)
+
+***
+
 3. Ik weet hoe ik Figma kan gebruiken om te variëren, hoe ik interactieve prototypes kan maken, en ik kan inschatten op welk moment ik verder ga in code. (2)
+
+https://www.figma.com/design/N38oJoMkVccTdzwRz3x3PP/FDND-Interface-Inventory-Sprint-4--Copy-?node-id=0-1&t=Uwt7rHNXZwh2xGYU-0
+
+***
+
 4. Ik weet alle Layout Modes in CSS en eigenschappen van elke te benoemen, kan van (onderdelen van) een ontwerp bepalen welke ik inzet, en ze toepassen en combineren. (2)
+
+7e54f9cde1d96e07f411f3f3db3fe983dd11e31c
+
+***
+
 5. Ik weet wat de WCAG richtlijnen zijn, hoe ik een WCAG audit met automatische en handmatige tests doe, en hoe ik testresultaten kan verwerken. (3)
+
+https://github.com/Chahedddd/all-human-accessible-website/issues/13
+
+***
+
 6. Ik weet hoe ik met alleen HTML een prototype van (een deel van) een ontwerp maak, en waarom een robuust fundament belangrijk is, voordat ik volgende lagen toevoeg. (2)
+
+***
+
 7. Ik weet hoe ik Mobile First ontwerp en ontwikkel, hoe ik dat kan herkennen in mijn CSS, hoe CSS nesting hierbij kan helpen, en wat het voordeel is van deze manier. (2)
+
+
+***
+
 8. Ik weet verschillende regels voor leesbaarheid van tekst, hoe ik de typografie kan aanpassen met CSS, en welke properties en units ik wanneer in kan zetten. (2)
 9. Ik weet hoe kleurcontrast te maken heeft met visuele hiërarchie én met toegankelijkheid, en hoe ik dit kan testen en verbeteren. (3)
 10. Ik weet hoe ik een duidelijke Readme en Wiki kan opleveren, hoe ik Markdown hierin toe kan passen, hoe ik mijn werk aan een opdrachtgever presenteer tijdens een Sprint Review en hoe ik inhoudelijke feedback kan krijgen. (3)
